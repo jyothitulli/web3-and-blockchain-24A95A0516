@@ -1,0 +1,5 @@
+This activity significantly improved my practical understanding of blockchain technology. While I previously understood blockchain concepts theoretically, working hands-on with MetaMask, faucets, Uniswap, and Etherscan made the system much clearer.
+
+One major insight was the difference between traditional databases and blockchains. Blockchain systems are decentralized, transparent, and append-only, meaning transactions are publicly verifiable and cannot be altered once confirmed. In contrast, traditional databases are centrally controlled and editable.
+
+Interacting with Uniswap helped me understand smart contracts as autonomous programs that execute predefined logic without intermediaries. The entire swap process worked without banks or centralized services, reinforcing the trustless nature of decentralized systems.
